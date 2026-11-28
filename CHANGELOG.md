@@ -2,6 +2,16 @@
 
 All notable changes to this repository are documented here. Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and [Semantic Versioning](https://semver.org/).
 
+## [v1.2.0] - 2026-11-28
+
+### Added
+- `self-evolution-auditor` skill (v2.0 sleep-time reflection audit with `evolution_ledger.json` tracking, 4-layer deduplication, falsifiable 3-run predictions, weekly precision checks, and rollback-safe backups).
+- `github-repo-publishing` skill (public-repo hygiene, Keep a Changelog + SemVer release checklist, GitHub About metadata, PowerShell 7 `git`/`gh` CLI guards, and `Invariants` anchor).
+- `starfield-xedit-reference` multi-file skill (`xEdit 4.1.5s` / Creation Engine 2 master and subrecord rules, `JvInterpreter` Pascal crash guards, `BSArch v1.1 x64` reference, and bundled `4.0`-`4.1.5s` `references/` changelogs).
+
+### Changed
+- `local-file-drive-collector`: Added PowerShell 7.6 `AutomationNull` and `-NoProfile` guards, pure 7-bit ASCII `.ps1` rules, scanner-safe credential redaction wording, SHA-256 manifest support, raw `_Gemini_Drop` Move-Then-Write delivery, and `Invariants` section.
+
 ## [v1.1.0] - 2026-11-27
 
 ### Added
