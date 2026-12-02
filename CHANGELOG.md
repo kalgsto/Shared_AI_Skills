@@ -2,6 +2,12 @@
 
 All notable changes to this repository are documented here. Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and [Semantic Versioning](https://semver.org/).
 
+## [v1.3.0] - 2026-12-01
+
+### Changed
+- `starfield-xedit-reference`: Added Starfield `TES4` flag reassignment rules (`0x0100` Small Master vs `0x0200` Update/Overlay), `-quickedit:<Plugin.esm>` CLI flag, zero-`RFCT` `Starfield.esm` note, sort-safe `VMAD` `Properties` (`dfSorted`) handle-direct population pattern, and `PapyrusCompiler.exe` (`4.7.0.5`) `$env:TEMP` working-directory isolation.
+- `github-repo-publishing`: Added chat URL post-processor safety guards, GitHub Pages repository rename `HTTP 404` caveat, `--homepage` metadata guidance, and `Verify-End-State` live URL terminal summary rule.
+
 ## [v1.2.0] - 2026-11-28
 
 ### Added
