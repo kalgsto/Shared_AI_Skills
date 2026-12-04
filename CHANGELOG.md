@@ -2,6 +2,11 @@
 
 All notable changes to this repository are documented here. Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and [Semantic Versioning](https://semver.org/).
 
+## [v1.3.1] - 2026-12-04
+
+### Changed
+- `starfield-xedit-reference`: Added Starfield ground-truth rules forbidding `.esp` uploads to Bethesda Creations (frequent `.esp`-to-`.esm` auto-conversion failure; always publish as `.esm`) and clarifying that `blueprintships-shatteredspace.esm` is a community Creation rather than an official Bethesda master.
+
 ## [v1.3.0] - 2026-12-01
 
 ### Changed
