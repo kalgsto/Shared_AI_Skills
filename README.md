@@ -1,28 +1,27 @@
 # Shared AI Skills
 
-Reusable Agent Skills for Gemini and Google Antigravity, organized in the standard `skills/<skill-name>/SKILL.md` layout (with optional `references/` subfolders for multi-file reference skills).
+Public reusable Agent Skills for Gemini, Google Antigravity, and compatible AI agent harnesses covering UI/UX engineering, agent self-evolution, research workflows, GitHub publishing, Discord formatting, and local file collection.
 
-## Available Skills
+## Included Skills
 
-| Skill | Description | Path |
-| :--- | :--- | :--- |
-| `local-file-drive-collector` | Generates a PowerShell 7 (`.ps1`) collector script that snapshots local Windows configs, logs, or workspace files into Google Drive (`_Gemini_Drop`) with automatic secret redaction, manifest hashes, and raw Drive delivery. | [`skills/local-file-drive-collector/SKILL.md`](skills/local-file-drive-collector/SKILL.md) |
-| `self-evolution-auditor` | Runs a quote-verified sleep-time reflection audit across recent agent sessions, atomic memories, skills, and synced IDE/CLI agent configs with `evolution_ledger.json` tracking, falsifiable 3-run predictions, and rollback-safe backups. | [`skills/self-evolution-auditor/SKILL.md`](skills/self-evolution-auditor/SKILL.md) |
-| `github-repo-publishing` | Enforces public-ready GitHub repository hygiene, Keep a Changelog + SemVer releases, GitHub About metadata, and defensive PowerShell 7 `git`/`gh` CLI workflows. | [`skills/github-repo-publishing/SKILL.md`](skills/github-repo-publishing/SKILL.md) |
-| `starfield-xedit-reference` | Ground-truth reference for xEdit / SF1Edit (through `v4.1.5s`), Starfield Creation Engine 2 `.esm` record and master-chain rules, `JvInterpreter` Pascal scripting crash guards, and `BSArch v1.1 x64` (includes bundled `references/` changelogs). | [`skills/starfield-xedit-reference/`](skills/starfield-xedit-reference/SKILL.md) |
-| `universal-discord-output` | Formats Discord messages, forum posts, announcements, FAQs, and `.md`/`.txt` attachments using Discord-supported Markdown, embed-free links, exact character-limit tracking, and one-click copy delivery. | [`skills/universal-discord-output/SKILL.md`](skills/universal-discord-output/SKILL.md) |
-| `notebooks-first-research` | Checks the user's curated Gemini Notebooks before running generic web searches, falling back to live web search only for brand-new releases or gaps. | [`skills/notebooks-first-research/SKILL.md`](skills/notebooks-first-research/SKILL.md) |
+| Skill | Focus |
+| :--- | :--- |
+| `skills/ui-ux-craft` | Dark-first low-density (`60-68ch`) UI/UX craft, grayscale-safe printability, `390x844` mobile responsiveness, WCAG 2.2 AA tooltips, OKLCH color systems, 4 automated browser verification gates, and a portable `always_on` rule template. |
+| `skills/self-evolution-auditor` | Structured reflection audits, `evolution_ledger.json` drift tracking, falsifiable predictions, and backup-safe skill patching. |
+| `skills/notebooks-first-research` | Grounding-first research workflow prioritizing curated reference notebooks before open-web search. |
+| `skills/github-repo-publishing` | Public-ready GitHub repository hygiene, Keep a Changelog + SemVer releases, About metadata, and hardened PowerShell 7 Git/gh workflows. |
+| `skills/local-file-drive-collector` | PowerShell 7 local file collector with secret redaction and SHA-256 manifests for cloud-drive handoff. |
+| `skills/universal-discord-output` | Clean, character-capped Markdown formatting for Discord announcements, release notes, and changelogs. |
 
-## How to Use
+## Usage
 
-### Gemini (Web)
-1. For single-file skills, download `SKILL.md` and upload it in **Skills Manager** (or ask Gemini to import it from this repository URL).
-2. For multi-file skills with a `references/` directory (such as `starfield-xedit-reference`), download the skill folder as a `.zip` archive containing `SKILL.md` and `references/` at its root, or ask Gemini to import the full skill directory.
+1. Copy any skill folder from `skills/<skill-name>/` into your agent harness skills directory (for example `~/.gemini/skills/`).
+2. For `ui-ux-craft`, optionally copy `skills/ui-ux-craft/templates/ui_ux_universal_defaults.md` into your global rules directory (for example `~/.gemini/config/rules/`) to enforce the four reading, dark-mode, print, and mobile defaults globally.
 
-### Google Antigravity
-1. Copy the desired skill folder (for example, `skills/self-evolution-auditor/` or `skills/starfield-xedit-reference/`) into `%USERPROFILE%\.gemini\config\skills\` (global) or `<your-project>\.agents\skills\` (per-project).
-2. Antigravity discovers `SKILL.md` and any bundled `references/` files automatically on the next turn.
+## Starfield Modding Skills
 
-## Changelog & License
+Starfield Creation Engine 2 and xEdit / SF1Edit modding skills (previously hosted here) now live in their own dedicated repository: [kalgsto/Starfield-AI-Skills](https://github.com/kalgsto/Starfield-AI-Skills).
 
-See [CHANGELOG.md](CHANGELOG.md) for release history. Released under the [MIT License](LICENSE).
+## License
+
+MIT License. See [LICENSE](LICENSE).
