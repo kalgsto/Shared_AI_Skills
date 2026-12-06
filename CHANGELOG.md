@@ -2,6 +2,11 @@
 
 All notable changes to this repository are documented here. Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and [Semantic Versioning](https://semver.org/).
 
+## [v2.2.0] - 2026-12-06
+
+### Added
+- `skills/github-repo-publishing`: Added Cold-Start Stranger portability rules and 1-tap GitHub Actions `workflow_dispatch` skill publisher template (`templates/publish-skill.yml`).
+
 ## [v2.1.0] - 2026-12-06
 
 ### Added
