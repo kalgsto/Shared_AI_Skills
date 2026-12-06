@@ -7,7 +7,8 @@ Public reusable Agent Skills for Gemini, Google Antigravity, and compatible AI a
 | Skill | Focus |
 | :--- | :--- |
 | `skills/ui-ux-craft` | Dark-first low-density (`60-68ch`) UI/UX craft, grayscale-safe printability, `390x844` mobile responsiveness, WCAG 2.2 AA tooltips, OKLCH color systems, 4 automated browser verification gates, and a portable `always_on` rule template. |
-| `skills/self-evolution-auditor` | Structured reflection audits, `evolution_ledger.json` drift tracking, falsifiable predictions, and backup-safe skill patching. |
+| `skills/epistemic-discipline` | Strict epistemic discipline, primary-source verification, explicit `UNVERIFIED` labeling, premise correction, exact UI click-path steps, and a portable `always_on` rule template. |
+|`skills/self-evolution-auditor` | Structured reflection audits, `evolution_ledger.json` drift tracking, falsifiable predictions, and backup-safe skill patching. |
 | `skills/notebooks-first-research` | Grounding-first research workflow prioritizing curated reference notebooks before open-web search. |
 | `skills/github-repo-publishing` | Public-ready GitHub repository hygiene, Keep a Changelog + SemVer releases, About metadata, and hardened PowerShell 7 Git/gh workflows. |
 | `skills/local-file-drive-collector` | PowerShell 7 local file collector with secret redaction and SHA-256 manifests for cloud-drive handoff. |
