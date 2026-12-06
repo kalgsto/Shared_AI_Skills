@@ -1,8 +1,8 @@
 ---
-name: self-evolution-auditor
+name: agent-self-improvement
 description: Audits recent agent conversations (default past 24 hours), silent tool or formatting retries, active memories, user skills, and synced IDE/CLI agent configuration snapshots using quote-verified gap analysis, evolution_ledger.json tracking, falsifiable 3-run predictions, and weekly rubric precision reviews. Use whenever running a self-evolution audit, checking for skill, memory, or cross-surface rule drift, reviewing recent mistakes, or applying approved patches with pre-patch backups.
 ---
-# Self-Evolution Auditor (v2.0)
+# Agent Self-Improvement
 
 Runs a lightweight, quote-verified sleep-time reflection audit (default `24-hour` window) across recent conversations, active workflow memories, user skills, and synced local IDE/CLI agent configurations (`_Gemini_Drop\Antigravity_Config_Audit\latest`), keeping every edit surgical, confirm-first, and rollback-safe.
 
