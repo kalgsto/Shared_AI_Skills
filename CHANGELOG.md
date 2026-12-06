@@ -2,6 +2,11 @@
 
 All notable changes to this repository are documented here. Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and [Semantic Versioning](https://semver.org/).
 
+## [v2.1.0] - 2026-12-06
+
+### Added
+- `skills/epistemic-discipline`: Strict epistemic discipline skill (`SKILL.md` and portable `templates/epistemic_discipline_rule.md` global rule).
+ 
 ## [v2.0.0] - 2026-12-06
 
 ### Added
