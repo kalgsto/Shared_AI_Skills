@@ -1,6 +1,6 @@
 ---
 name: agent-self-improvement
-description: Audits recent agent conversations (default past 24 hours), silent tool or formatting retries, active memories, user skills, and synced IDE/CLI agent configuration snapshots using quote-verified gap analysis, evolution_ledger.json tracking, falsifiable 3-run predictions, collateral-regression checks, rollback failure distillation, and weekly rubric precision reviews. Use whenever running a self-evolution audit, checking for skill, memory, or cross-surface rule drift, reviewing recent mistakes, or applying approved patches with pre-patch backups.
+description: Audits recent agent conversations (default past 24 hours), silent tool or formatting retries, sycophancy and over-fitting regressions, active memories, user skills, and synced IDE/CLI agent configuration snapshots using quote-verified gap analysis, evolution_ledger.json tracking, falsifiable 3-run predictions, collateral-regression checks, rollback failure distillation, and weekly rubric precision reviews. Use whenever running a self-evolution audit, checking for skill, memory, or cross-surface rule drift, reviewing recent mistakes, or applying approved patches with pre-patch backups.
 ---
 # Agent Self-Improvement
 
@@ -22,9 +22,10 @@ Runs a lightweight, quote-verified sleep-time reflection audit (default `24-hour
 
 2. **Scope Recent Conversations & Silent Friction (Default Past 24 Hours):**
    - List conversations from the lookback window. Skip casual Q&A threads with zero friction, and read relevant workflow, coding, scripting, and publishing transcripts (delegate to parallel subagents if more than 8 transcripts require reading).
-   - Extract two classes of verifiable signal:
+   - Extract three classes of verifiable signal:
      - **Explicit User Corrections:** Verbatim user corrections, pushbacks, retries, or newly stated workflow rules and invariants.
      - **Silent Trajectory Friction:** Repeated tool retries, parser/schema errors, or chat link/formatting mangling caused by the assistant even when the user did not complain.
+     - **Sycophancy & Over-Fitting Regressions:** Quote-verified instances of (a) uncritical rule proliferation (proposing or saving a new permanent rule or memory for a one-off incident without checking overlap or pruning), (b) hedged or delayed pushback (validating a flawed premise or executing a suboptimal plan until the user hit friction), or (c) contrarian false positives (nitpicking pure style/taste or re-litigating a reversible decision after the user committed — also track as a `non_target_checks` collateral-regression guard).
 
 3. **Deduplicate Across All Four Context Layers:**
    - **Atomic Workflow Memories:** Inspect active workflow memories and keep each domain-scoped file concise (`<= 2,500` tokens) so updates never trigger monolithic overwrite loss (Context Collapse).

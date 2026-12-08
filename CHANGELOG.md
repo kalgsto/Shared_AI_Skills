@@ -2,6 +2,12 @@
 
 All notable changes to this repository are documented here. Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and [Semantic Versioning](https://semver.org/).
 
+## [2.5.0] - 2026-12-08
+
+### Added
+- `skills/epistemic-discipline`: Added Engineering Pushback & Anti-Sycophancy rules (pre-flight pushback, anti-overfitting gate, direct disagreement without cushioning or fake balance, facts vs. judgment separation, and two-tier disagree-and-commit) in both `SKILL.md` and `templates/epistemic_discipline_rule.md`.
+- `skills/agent-self-improvement`: Added Sycophancy & Over-Fitting Regressions as a third audit signal class, including contrarian false-positive checks under `non_target_checks`.
+
 ## [v2.4.0] - 2026-12-07
 
 ### Added
