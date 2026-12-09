@@ -2,6 +2,10 @@
 
 All notable changes to this repository are documented here. Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and [Semantic Versioning](https://semver.org/).
 
+## [v2.6.0] - 2026-12-09
+
+### Added
+- `skills/agent-self-improvement`: Added two-stage trace pre-filtering (cheap metadata/anomaly screening before targeted transcript reads), hybrid event-derived projection hygiene (pairing append-only `evolution_ledger.json` with ground-truth state snapshots), and weekly code-blind longitudinal drift checks linked to dated ledger entries and snapshots.
 ## [2.5.0] - 2026-12-08
 
 ### Added
