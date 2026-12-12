@@ -2,6 +2,11 @@
 
 All notable changes to this repository are documented here. Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and [Semantic Versioning](https://semver.org/).
 
+## [v2.7.0] - 2026-12-11
+
+### Added
+- `skills/agent-self-improvement`: Added Cluster-Trace Repair on Alarm in Step 3 so stale facts, retired paths, and rolled-back rules are traced and repaired across all linked memories, skills, local config snapshots, and reference digests in one diff with `non_target_checks` validation.
+
 ## [v2.6.0] - 2026-12-09
 
 ### Added

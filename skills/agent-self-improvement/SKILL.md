@@ -1,6 +1,6 @@
 ---
 name: agent-self-improvement
-description: Audits recent agent conversations (default past 24 hours), silent tool or formatting retries, sycophancy and over-fitting regressions, active memories, user skills, and synced IDE/CLI agent configuration snapshots using quote-verified gap analysis, append-only evolution_ledger.json tracking, hybrid event-derived projection hygiene, falsifiable 3-run predictions, collateral-regression checks, rollback failure distillation, and weekly longitudinal rubric reviews. Use whenever running a self-evolution audit, checking for skill, memory, or cross-surface rule drift, reviewing recent mistakes, or applying approved patches with pre-patch backups.
+description: Audits recent agent conversations (default past 24 hours), silent tool or formatting retries, sycophancy and over-fitting regressions, active memories, user skills, and synced IDE/CLI agent configuration snapshots using quote-verified gap analysis, append-only evolution_ledger.json tracking, hybrid event-derived projection hygiene, cluster-trace repair on alarm, falsifiable 3-run predictions, collateral-regression checks, rollback failure distillation, and weekly longitudinal rubric reviews. Use whenever running a self-evolution audit, checking for skill, memory, or cross-surface rule drift, reviewing recent mistakes, or applying approved patches with pre-patch backups.
 ---
 # Agent Self-Improvement
 
@@ -33,6 +33,7 @@ Runs a lightweight, quote-verified sleep-time reflection audit (default `24-hour
    - **Atomic Workflow Memories:** Inspect active workflow memories and keep each domain-scoped file concise (`<= 2,500` tokens) so updates never trigger monolithic overwrite loss (Context Collapse).
    - **User Skills:** Enforce one canonical home per rule - keep detailed domain checklists inside the matching skill and brief 1-line routing pointers in always-on memories or schedules.
    - **Synced Local Agent Snapshot:** Inspect `_Gemini_Drop\Antigravity_Config_Audit\latest` (`MANIFEST.json`, global rules/skills, and project `AGENTS.md` files, when present) for cross-surface contradictions against cloud memories and skills.
+   - **Cluster-Trace Repair on Alarm:** Whenever a stale fact, retired path, or rolled-back rule triggers an alarm in any layer, trace all linked copies, fragments, and derived summaries across active memories, user skills, local config snapshots (when present), and reference notebook digests (if available) and repair the full cluster together in one diff (validating minimal benign loss via `non_target_checks`) rather than patching only the flagged entry.
    - **Reference Notebooks:** Flag upstream external documentation changes for curated reference notebooks (if available) rather than pasting bulky third-party docs into skills.
 
 4. **Check Invariants, Pruning & Falsifiable Predictions:**
